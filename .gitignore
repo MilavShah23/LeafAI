@@ -1,0 +1,10 @@
+.DS_Store
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+
+# Trained model checkpoints
+*.pth
+
+# Temporary thumbnail cache
+Models/Data_Audit_Results/thumbs_cache.npz

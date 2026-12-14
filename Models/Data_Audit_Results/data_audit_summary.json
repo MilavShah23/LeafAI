@@ -1,0 +1,44 @@
+{
+  "train_images": 70295,
+  "valid_images": 17572,
+  "classes": 38,
+  "species": 14,
+  "imbalance_ratio": 1.231,
+  "image_sizes": {
+    "256x256": 87867
+  },
+  "colour_modes": {
+    "RGB": 87867
+  },
+  "corrupt_files": 0,
+  "duplicates_within_train": 18,
+  "duplicates_within_valid": 2,
+  "exact_duplicates_across_splits": 6,
+  "same_image_different_labels": 0,
+  "distinct_originals_train": 68370,
+  "distinct_originals_valid": 17093,
+  "originals_in_both_splits": 6,
+  "valid_images_sharing_original_with_train": 6,
+  "valid_images_sharing_original_pct": 0.03,
+  "files_without_source_name_train": 1907,
+  "files_without_source_name_valid": 477,
+  "near_duplicate_counts": {
+    "0.99": {
+      "valid_with_match_in_train": 9848,
+      "valid_with_match_in_valid": 3542
+    },
+    "0.97": {
+      "valid_with_match_in_train": 9995,
+      "valid_with_match_in_valid": 3668
+    },
+    "0.95": {
+      "valid_with_match_in_train": 10233,
+      "valid_with_match_in_valid": 3838
+    },
+    "0.9": {
+      "valid_with_match_in_train": 12061,
+      "valid_with_match_in_valid": 5799
+    }
+  },
+  "near_duplicate_method": "24x24 grey thumbnails, correlation, 8 orientations"
+}

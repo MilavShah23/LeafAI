@@ -1,0 +1,13 @@
+model,validation subset,images,accuracy_%,95% CI
+Custom CNN,all validation,17572,91.71,91.30 to 92.11
+Custom CNN,shares source with train,6,66.67,30.00 to 90.32
+Custom CNN,"named, no shared source",17089,91.5,91.08 to 91.91
+Custom CNN,no source name (not checkable),477,99.58,98.48 to 99.88
+ResNet18 feature extraction,all validation,17572,94.58,94.24 to 94.91
+ResNet18 feature extraction,shares source with train,6,100.0,60.97 to 100.00
+ResNet18 feature extraction,"named, no shared source",17089,94.44,94.09 to 94.77
+ResNet18 feature extraction,no source name (not checkable),477,99.58,98.48 to 99.88
+ResNet18 fine-tuning,all validation,17572,98.8,98.63 to 98.95
+ResNet18 fine-tuning,shares source with train,6,100.0,60.97 to 100.00
+ResNet18 fine-tuning,"named, no shared source",17089,98.77,98.59 to 98.92
+ResNet18 fine-tuning,no source name (not checkable),477,100.0,99.20 to 100.00

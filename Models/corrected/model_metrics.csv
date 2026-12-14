@@ -1,0 +1,4 @@
+model,errors,accuracy_%,95% CI (%),macro precision,macro recall,macro F1,weighted F1
+Custom CNN,1456,91.71,91.30 to 92.11,0.9223,0.9174,0.9171,0.9168
+ResNet18 feature extraction,952,94.58,94.24 to 94.91,0.9477,0.9455,0.9458,0.9457
+ResNet18 fine-tuning,211,98.8,98.63 to 98.95,0.9886,0.9875,0.9878,0.9879

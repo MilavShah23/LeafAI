@@ -1,0 +1,10 @@
+model,masked region,mean_confidence_drop,std_error,flip_rate_pct
+Custom CNN,top-attended,0.463,0.032,51.333
+Custom CNN,shuffled control,0.465,0.033,50.667
+Custom CNN,least-attended,0.375,0.033,40.667
+ResNet18 feature extraction,top-attended,0.459,0.032,46.0
+ResNet18 feature extraction,shuffled control,0.455,0.034,46.0
+ResNet18 feature extraction,least-attended,0.061,0.018,8.667
+ResNet18 fine-tuning,top-attended,0.346,0.035,34.667
+ResNet18 fine-tuning,shuffled control,0.367,0.037,36.0
+ResNet18 fine-tuning,least-attended,0.009,0.007,0.667

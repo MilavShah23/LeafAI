@@ -1,0 +1,26 @@
+[
+    {
+        "Model":"CNN",
+        "Accuracy":0.917140906,
+        "Macro Precision":0.9222596524,
+        "Macro Recall":0.917447343,
+        "Macro F1":0.9171233899,
+        "Weighted F1":0.916834957
+    },
+    {
+        "Model":"ResNet18 Feature Extraction",
+        "Accuracy":0.9458229001,
+        "Macro Precision":0.9477053212,
+        "Macro Recall":0.9454510371,
+        "Macro F1":0.9457806194,
+        "Weighted F1":0.9457463263
+    },
+    {
+        "Model":"ResNet18 Fine-Tuning",
+        "Accuracy":0.9879922604,
+        "Macro Precision":0.9885560461,
+        "Macro Recall":0.9875098341,
+        "Macro F1":0.987764854,
+        "Weighted F1":0.9879485054
+    }
+]

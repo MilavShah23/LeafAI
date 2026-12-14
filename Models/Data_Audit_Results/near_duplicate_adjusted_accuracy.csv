@@ -1,0 +1,22 @@
+model,validation subset,images,accuracy_%,95% CI
+Custom CNN,all validation,17572,91.71,91.30 to 92.11
+Custom CNN,near-copy in train (>= 0.99),9848,91.26,90.68 to 91.80
+Custom CNN,no near-copy (< 0.99),7724,92.3,91.68 to 92.87
+Custom CNN,near-copy in train (>= 0.97),9995,91.32,90.75 to 91.85
+Custom CNN,no near-copy (< 0.97),7577,92.24,91.62 to 92.82
+Custom CNN,near-copy in train (>= 0.95),10233,91.39,90.83 to 91.92
+Custom CNN,no near-copy (< 0.95),7339,92.17,91.53 to 92.76
+ResNet18 feature extraction,all validation,17572,94.58,94.24 to 94.91
+ResNet18 feature extraction,near-copy in train (>= 0.99),9848,94.9,94.45 to 95.32
+ResNet18 feature extraction,no near-copy (< 0.99),7724,94.17,93.63 to 94.67
+ResNet18 feature extraction,near-copy in train (>= 0.97),9995,94.91,94.46 to 95.32
+ResNet18 feature extraction,no near-copy (< 0.97),7577,94.15,93.60 to 94.66
+ResNet18 feature extraction,near-copy in train (>= 0.95),10233,94.95,94.51 to 95.36
+ResNet18 feature extraction,no near-copy (< 0.95),7339,94.07,93.51 to 94.59
+ResNet18 fine-tuning,all validation,17572,98.8,98.63 to 98.95
+ResNet18 fine-tuning,near-copy in train (>= 0.99),9848,98.95,98.73 to 99.14
+ResNet18 fine-tuning,no near-copy (< 0.99),7724,98.6,98.31 to 98.84
+ResNet18 fine-tuning,near-copy in train (>= 0.97),9995,98.94,98.72 to 99.12
+ResNet18 fine-tuning,no near-copy (< 0.97),7577,98.61,98.33 to 98.85
+ResNet18 fine-tuning,near-copy in train (>= 0.95),10233,98.93,98.72 to 99.12
+ResNet18 fine-tuning,no near-copy (< 0.95),7339,98.61,98.32 to 98.85
